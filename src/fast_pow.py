@@ -1,6 +1,9 @@
-def fastPow(number, power):
+def fast_pow(number, power):
     result = number
     flag = False
+    
+    if not isinstance(result,int) or not isinstance(power,int):
+        raise ValueError("Please, input only integers numbers")
     
     if power == 0:
         return result
