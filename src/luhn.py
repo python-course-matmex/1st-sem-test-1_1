@@ -36,7 +36,7 @@ def util() -> None:
             else:
                 print("Incorrect")
         except ValueError:
-            print("The card number must be a string of numbers separated by spaces or without them")
+            print("The card number must be a string of numbers (more than 1) separated by spaces or without them")
         except KeyboardInterrupt:
             print("To exit, please enter -1")
 
