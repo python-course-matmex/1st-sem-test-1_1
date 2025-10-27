@@ -1,8 +1,8 @@
 def fast_pow(number: int, power: int) -> int:
-    if type(number) != int or type(power) != int:
-        raise Exception("Arguments must be of integer type")
+    if not isinstance(number, int) or not isinstance(power, int):
+        raise TypeError("Arguments must be of integer type")
     if power < 0:
-        raise Exception("The power must be a positive number")
+        raise ValueError("The power must be a positive number")
     
     if power == 0:
         return 1
