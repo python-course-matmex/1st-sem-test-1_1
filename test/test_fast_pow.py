@@ -15,8 +15,9 @@ def test_zero():
 
 def test_incorrect_number():
     fast_pow("124", 4)
+    assert False
 
 
 def test_incorrect_power():
     fast_pow(124, "4")
-
+    assert False
